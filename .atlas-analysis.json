@@ -1,0 +1,132 @@
+{
+  "projectType": "saas",
+  "projectName": "Priced",
+  "projectDescription": "Trade prediction markets directly from your X timeline with AI-powered semantic matching and Solana Blinks integration.",
+  "theme": "aspen",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/semantic-matching",
+              "features/trading",
+              "features/portfolio"
+            ]
+          },
+          {
+            "group": "Extension Guide",
+            "pages": [
+              "extension/using-the-extension",
+              "extension/access-codes",
+              "extension/settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "architecture/system-overview",
+              "architecture/how-it-works"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "architecture/chrome-extension",
+              "architecture/matching-backend",
+              "architecture/actions-server",
+              "architecture/data-pipeline"
+            ]
+          },
+          {
+            "group": "Technical Details",
+            "pages": [
+              "architecture/embedding-model",
+              "architecture/matching-algorithm",
+              "architecture/market-selection"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Backend API",
+            "pages": [
+              "api/overview",
+              "api/match",
+              "api/prices",
+              "api/markets",
+              "api/access"
+            ]
+          },
+          {
+            "group": "Solana Actions",
+            "pages": [
+              "api/actions/overview",
+              "api/actions/trade"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Building",
+            "pages": [
+              "development/setup",
+              "development/building-extension",
+              "development/running-backend"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/data-sync"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered semantic matching of tweets to prediction markets",
+    "Real-time market cards embedded directly in X timeline",
+    "One-click trading via Solana Blinks integration",
+    "Portfolio tracking and PnL dashboard",
+    "Invite-based access control system",
+    "Smart batching and visibility-based tweet processing",
+    "Cross-encoder reranking for high-accuracy matches",
+    "Live price updates from Jupiter Prediction Markets"
+  ],
+  "publicApiSurface": [
+    "POST /match - Match tweets to prediction market events",
+    "POST /prices - Fetch live prices for market IDs",
+    "GET /market/{marketId} - Get market details by ID",
+    "POST /validate-access - Validate invite access codes",
+    "GET /health - Service health check",
+    "GET /api/actions/trade/{marketId} - Solana Action metadata",
+    "POST /api/actions/trade/{marketId} - Execute Solana trade transaction"
+  ]
+}
